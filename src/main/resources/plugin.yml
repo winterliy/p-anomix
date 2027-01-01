@@ -1,0 +1,14 @@
+name: p-anomix
+main: winterliy.panomix.Panomix
+version: '${version}'
+api-version: '26.3'
+libraries:
+  - org.jetbrains.kotlin:kotlin-stdlib:2.4.21
+softdepend: [Navier]
+commands:
+  ix:
+    permission: panomix.manage
+    usage: /ix ground <index> <name> | player <index> <add|delete> <player> | pianist <index> [player] | native <on|off>
+permissions:
+  panomix.manage:
+    default: op
